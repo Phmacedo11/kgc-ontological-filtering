@@ -1,0 +1,15 @@
+# checkpoints e modelos treinados (pesados demais pro git)
+*.mdl
+*.pt
+*.pth
+*.bin
+
+# resultados experimentais (checkpoints, logs de avaliação) — grande demais pro git
+results/
+
+# caches Python
+__pycache__/
+*.pyc
+
+# ambientes
+envs/
